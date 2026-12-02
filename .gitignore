@@ -1,0 +1,19 @@
+# Rust / Cargo build artifacts
+/target/
+**/*.rs.bk
+
+# Trunk / WASM build artifacts
+/dist/
+
+# Environment & local secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.log
